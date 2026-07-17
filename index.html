@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impacto 3-6-9 | Cooperativa de Consumo — Únete a la Red en México</title>
+  <meta name="description" content="Impacto 3-6-9 (Cooperativa Impacto 369 Potosí Mayab) es una cooperativa de consumo en México. Súmate a una red de personas que cooperan, acceden a beneficios de consumo y crecen juntas. Escríbenos por WhatsApp.">
+  <meta name="keywords" content="Impacto 3-6-9, cooperativa de consumo, cooperativa México, red de beneficios, cooperativismo, aportación económica, Cooperativa Impacto 369 Potosí Mayab">
+  <meta property="og:title" content="Impacto 3-6-9 | Cooperativa de Consumo">
+  <meta property="og:description" content="Una red de personas que cooperan y crecen juntas. Conoce el modelo de Impacto 3-6-9 y únete por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/logo-color.png">
+  <meta name="theme-color" content="#0C0052">
+
+  <link rel="icon" type="image/png" href="img/logo-color.png">
+  <link rel="apple-touch-icon" href="img/logo-color.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       LOADER
+  ══════════════════════════════════════════════════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-mark">
+      <div class="loader-ring"></div>
+      <img src="img/logo-color.png" alt="">
+    </div>
+    <div class="loader-word">IMPACTO <span>3-6-9</span></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════════ -->
+  <header id="navbar" role="banner">
+    <div class="container">
+      <div class="nav-inner">
+
+        <a href="#hero" class="nav-logo" aria-label="Impacto 3-6-9 — inicio">
+          <img src="img/logo-white.png" alt="Impacto 3-6-9 — Cooperativa de Consumo">
+        </a>
+
+        <nav aria-label="Navegación principal">
+          <ul class="nav-links">
+            <li><a href="#que-es">Qué es</a></li>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#como-funciona">Cómo funciona</a></li>
+            <li><a href="#requisitos">Requisitos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <a href="https://wa.me/525564819302?text=Hola%2C%20vi%20su%20p%C3%A1gina%20de%20Impacto%203-6-9%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n."
+           target="_blank" rel="noopener noreferrer"
+           class="btn-primary nav-cta" style="font-size:13.5px; padding:13px 26px;">
+          Únete por WhatsApp
+        </a>
+
+        <button class="hamburger" id="hamburger"
+                aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mob-menu" aria-label="Menú móvil">
+      <a href="#que-es">Qué es</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#requisitos">Requisitos</a>
+      <a href="#contacto">Contacto</a>
+      <a href="https://wa.me/525564819302" target="_blank" rel="noopener noreferrer">Únete por WhatsApp →</a>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════════ -->
+  <main>
+    <section id="hero" aria-labelledby="hero-heading">
+
+      <!-- Parallax background image -->
+      <div class="hero-bg" data-parallax="0.12"
+           style="background-image:url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&amp;w=1800&amp;auto=format&amp;fit=crop');"
+           aria-hidden="true"></div>
+      <div class="hero-tint" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-rays" aria-hidden="true">
+        <div class="hero-ray r1"></div>
+        <div class="hero-ray r2"></div>
+        <div class="hero-ray r3"></div>
+        <div class="hero-ray r4"></div>
+        <div class="hero-ray r5"></div>
+      </div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-scanline" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+
+          <div class="hero-badge" id="hero-badge" aria-hidden="true">
+            <div class="badge-dot"></div>
+            Cooperativa de Consumo · Red en México 🇲🇽
+          </div>
+
+          <h1 class="hero-title" id="hero-heading">
+            <span class="line" data-text="Nadie llega a la meta"><span class="type-target"></span></span>
+            <span class="line" data-text="si no llegamos todos."><span class="type-target accent-fill"></span></span>
+          </h1>
+
+          <p class="hero-sub" id="hero-sub">
+            Impacto 3-6-9 es una <strong>cooperativa de consumo</strong>: te sumas con una aportación económica, activas tu red y accedes a <strong>beneficios reales</strong>. Cooperación de verdad, con resultados en comunidad.
+          </p>
+
+          <div class="hero-ctas" id="hero-ctas">
+            <a href="https://wa.me/525564819302?text=Hola%2C%20quiero%20unirme%20a%20la%20red%20de%20Impacto%203-6-9.%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              Únete a la Red
+              <i class="fa-brands fa-whatsapp" style="font-size:16px;"></i>
+            </a>
+            <a href="#que-es" class="btn-outline">
+              <i class="fa-solid fa-people-group" style="font-size:15px; color:var(--gray);"></i>
+              Conoce el Modelo
+            </a>
+          </div>
+
+          <div class="hero-trust" id="hero-trust" aria-label="Credenciales">
+            <div class="trust-item">
+              <i class="fa-solid fa-people-arrows"></i>
+              Cooperativa de Consumo
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-solid fa-globe-americas"></i>
+              Red en México
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-solid fa-calendar-check"></i>
+              Año Internacional de las Cooperativas 2026
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <div class="scroll-mouse">
+          <div class="scroll-mouse-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         MARQUEE
+    ══════════════════════════════════════════════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-inner" id="marquee"></div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════
+         QUÉ ES — Features
+    ══════════════════════════════════════════════════ -->
+    <section id="que-es" aria-labelledby="why-heading">
+      <div class="container">
+
+        <div class="why-header">
+          <div class="reveal">
+            <div class="label">La Cooperativa</div>
+            <h2 class="why-quote" id="why-heading">
+              No vendemos un producto.
+              <em>Construimos una red de personas que cooperan y crecen juntas.</em>
+            </h2>
+          </div>
+          <p class="why-sub reveal d2">
+            Impacto 3-6-9 (Cooperativa Impacto 369 Potosí Mayab) es una cooperativa de consumo: te sumas con una aportación económica, invitas a otras personas a la red y, a cambio, accedes a beneficios económicos y de consumo reales.
+          </p>
+        </div>
+
+        <div class="features-grid">
+
+          <div class="f-card reveal">
+            <div class="f-num" aria-hidden="true">01</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+            <h3>Red de Personas</h3>
+            <p>Formas parte de una comunidad activa, integrada por personas con intereses individuales y colectivos que se apoyan para avanzar juntas.</p>
+          </div>
+
+          <div class="f-card reveal d1">
+            <div class="f-num" aria-hidden="true">02</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-hand-holding-dollar"></i>
+            </div>
+            <h3>Aportación Accesible</h3>
+            <p>Te sumas a la cooperativa con una aportación económica y activas tu lugar dentro de la red desde el primer momento.</p>
+          </div>
+
+          <div class="f-card reveal d2">
+            <div class="f-num" aria-hidden="true">03</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <h3>Beneficios de Consumo</h3>
+            <p>Accede a beneficios afiliados a la cooperativa.</p>
+          </div>
+
+          <div class="f-card reveal d3">
+            <div class="f-num" aria-hidden="true">04</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-arrow-trend-up"></i>
+            </div>
+            <h3>Crecimiento Colectivo</h3>
+            <p>Invita a más personas, haz crecer tu red y avanza dentro del modelo cooperativo de Impacto 3-6-9.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         FILOSOFÍA — quote band con imagen de fondo (parallax)
+    ══════════════════════════════════════════════════ -->
+    <section id="filosofia" class="section-media" aria-label="Filosofía de la cooperativa">
+      <div class="section-bg" data-parallax="0.18"
+           style="background-image:url('https://images.unsplash.com/photo-1518659526054-190340b32735?q=80&amp;w=1800&amp;auto=format&amp;fit=crop');"
+           aria-hidden="true"></div>
+      <div class="section-tint" aria-hidden="true"></div>
+      <div class="section-shade" aria-hidden="true"></div>
+      <div class="particles-layer" aria-hidden="true"></div>
+
+      <div class="container reveal">
+        <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+        <p class="quote-text">
+          La cooperación es la convicción plena de que <span>nadie puede llegar a la meta si no llegamos todos.</span>
+        </p>
+        <div class="quote-cite">Filosofía Impacto 3-6-9</div>
+        <div class="quote-tag">
+          <i class="fa-solid fa-earth-americas"></i>
+          Cooperativismo con presencia en México
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         BENEFICIOS
+    ══════════════════════════════════════════════════ -->
+    <section id="beneficios" aria-labelledby="amb-heading">
+      <div class="container">
+
+        <div class="ambientes-top">
+          <div class="reveal">
+            <div class="label">Beneficios</div>
+            <h2 class="section-title" id="amb-heading">
+              Cooperar también<br>
+              <span class="accent">tiene recompensa</span>
+            </h2>
+            <p style="color:var(--gray); margin-top:16px; font-size:15.5px; max-width:440px; line-height:1.7;">
+              Al sumarte a la red, tu participación se traduce en comunidad, beneficios de consumo y crecimiento constante.
+            </p>
+          </div>
+          <div class="reveal d2">
+            <span class="ambiente-pill">Red · Consumo · Crecimiento</span>
+          </div>
+        </div>
+
+        <div class="ambientes-grid">
+
+          <div class="amb-card reveal">
+            <img class="amb-img"
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1400&auto=format&fit=crop"
+              alt="Comunidad de personas colaborando y sonriendo, representando la red de Impacto 3-6-9">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(49,255,251,0.12); border-color:rgba(49,255,251,0.4);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-people-group" style="color:var(--cyan);"></i>
+              </div>
+              <h3>Red de Apoyo</h3>
+              <p>Una comunidad real de personas cooperando, compartiendo experiencia y creciendo en red todos los días.</p>
+              <div class="amb-temp">Comunidad Activa</div>
+            </div>
+          </div>
+
+          <div class="amb-card reveal d1">
+            <img class="amb-img"
+              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1400&auto=format&fit=crop"
+              alt="Persona pagando en un comercio afiliado, representando los beneficios de consumo de la cooperativa">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(27,114,230,0.15); border-color:rgba(16,145,249,0.4);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-store" style="color:#7fc3ff;"></i>
+              </div>
+              <h3>Consumo con Beneficios</h3>
+              <p>Accede a beneficios afiliados a la cooperativa.</p>
+              <div class="amb-temp">Comercios Afiliados</div>
+            </div>
+          </div>
+
+          <div class="amb-card reveal d2">
+            <img class="amb-img"
+              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1400&auto=format&fit=crop"
+              alt="Personas celebrando un logro en equipo, representando el crecimiento dentro de la red">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(162,94,215,0.15); border-color:rgba(162,94,215,0.4);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-arrow-trend-up" style="color:#cfa3ee;"></i>
+              </div>
+              <h3>Reconocimiento y Crecimiento</h3>
+              <p>Cada persona que invitas suma. Avanza dentro del modelo cooperativo conforme tu red crece.</p>
+              <div class="amb-temp">Crecimiento por Red</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         CÓMO FUNCIONA — con fondo parallax
+    ══════════════════════════════════════════════════ -->
+    <section id="como-funciona" class="section-media" aria-labelledby="proceso-heading">
+      <div class="section-bg" data-parallax="0.16"
+           style="background-image:url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&amp;w=1800&amp;auto=format&amp;fit=crop');"
+           aria-hidden="true"></div>
+      <div class="section-tint" aria-hidden="true"></div>
+      <div class="section-shade" aria-hidden="true"></div>
+      <div class="particles-layer" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="proceso-header reveal">
+          <div class="label">Cómo Funciona</div>
+          <h2 class="section-title" id="proceso-heading">
+            Simple, transparente y <span class="accent">en comunidad</span>
+          </h2>
+          <p>Así de claro es sumarte a la red de Impacto 3-6-9.</p>
+        </div>
+
+        <div class="proceso-grid">
+
+          <div class="proceso-step reveal">
+            <div class="step-number">Paso 01</div>
+            <h3>Únete a la Red</h3>
+            <p>Haz tu aportación económica y activa tu lugar dentro de la cooperativa de consumo.</p>
+          </div>
+
+          <div class="proceso-step reveal d1">
+            <div class="step-number">Paso 02</div>
+            <h3>Invita y Construye</h3>
+            <p>Comparte la oportunidad con más personas. Cada persona que se une fortalece tu red.</p>
+          </div>
+
+          <div class="proceso-step reveal d2">
+            <div class="step-number">Paso 03</div>
+            <h3>Recibe tus Beneficios</h3>
+            <p>Accede a beneficios económicos y de consumo conforme tu red crece dentro del modelo cooperativo.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         TU TARJETA DE BENEFICIOS
+    ══════════════════════════════════════════════════ -->
+    <section id="producto" aria-labelledby="prod-heading">
+      <div class="container">
+        <div class="producto-wrap">
+
+          <div class="reveal">
+            <div class="label">Beneficios Impacto 3-6-9</div>
+            <h2 class="section-title" id="prod-heading">
+              Una red que se<br>
+              <span class="accent">lleva contigo</span>
+            </h2>
+            <p class="producto-lead">
+              Al sumarte a la cooperativa, tu membresía te respalda dentro de la red de beneficios y consumo de Impacto 3-6-9.
+            </p>
+
+            <ul class="feature-rows" aria-label="Beneficios de la membresía">
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-people-group"></i></div>
+                <div>
+                  <h4>Comunidad Activa</h4>
+                  <p>Formas parte de una red de personas reales, cooperando con un mismo objetivo.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-bag-shopping"></i></div>
+                <div>
+                  <h4>Consumo Inteligente</h4>
+                  <p>Aprovecha beneficios en comercios y negocios afiliados a la cooperativa.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-share-nodes"></i></div>
+                <div>
+                  <h4>Crecimiento por Red</h4>
+                  <p>Invita, construye tu red y avanza dentro del modelo cooperativo.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-shield-heart"></i></div>
+                <div>
+                  <h4>Respaldo Cooperativo</h4>
+                  <p>Un modelo basado en los principios del cooperativismo, no en la venta de productos.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="specs-bar" role="list" aria-label="Valores de la cooperativa">
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">Cooperación</span>
+                <span class="spec-name">Principio base</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">Comunidad</span>
+                <span class="spec-name">Red real</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">Transparencia</span>
+                <span class="spec-name">Modelo claro</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">Crecimiento</span>
+                <span class="spec-name">En conjunto</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal d2">
+            <div class="panel-scene">
+              <div class="card-glow" aria-hidden="true"></div>
+              <div class="card-visual">
+                <img src="img/tarjeta-beneficios.jpg" alt="Tarjeta de beneficios de la cooperativa Impacto 3-6-9">
+              </div>
+              <div class="p-badge pb-tl" aria-hidden="true">
+                <div class="p-badge-dot"></div>
+                Membresía Impacto 3-6-9
+              </div>
+              <div class="p-badge pb-br" aria-hidden="true">
+                <i class="fa-solid fa-bolt" style="color:var(--cyan);"></i>
+                Beneficios en Red
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         NUESTROS PILARES
+    ══════════════════════════════════════════════════ -->
+    <section id="pilares" aria-label="Pilares de la cooperativa">
+      <div class="container">
+        <div class="pilares-hdr reveal">
+          <div class="label">Nuestros Pilares</div>
+          <h2 class="section-title">Los principios que <span class="accent">nos mueven</span></h2>
+          <p>El mismo espíritu cooperativista que respalda a Impacto 3-6-9.</p>
+        </div>
+
+        <div class="pilares-grid" role="list">
+          <div class="pilar-cell reveal" role="listitem">
+            <div class="pilar-icon" aria-hidden="true"><i class="fa-solid fa-hands-holding-circle"></i></div>
+            <div class="pilar-title">Unidos</div>
+            <div class="pilar-lbl">Somos más fuertes</div>
+          </div>
+          <div class="pilar-cell reveal d1" role="listitem">
+            <div class="pilar-icon" aria-hidden="true"><i class="fa-solid fa-arrow-trend-up"></i></div>
+            <div class="pilar-title">Cooperamos</div>
+            <div class="pilar-lbl">Para progresar</div>
+          </div>
+          <div class="pilar-cell reveal d2" role="listitem">
+            <div class="pilar-icon" aria-hidden="true"><i class="fa-solid fa-earth-americas"></i></div>
+            <div class="pilar-title">Transformamos</div>
+            <div class="pilar-lbl">Nuestras comunidades</div>
+          </div>
+          <div class="pilar-cell reveal d3" role="listitem">
+            <div class="pilar-icon" aria-hidden="true"><i class="fa-solid fa-people-group"></i></div>
+            <div class="pilar-title">Impacto 3-6-9</div>
+            <div class="pilar-lbl">Cooperativa de consumo</div>
+          </div>
+        </div>
+
+        <div class="pilares-badge reveal">
+          <i class="fa-solid fa-calendar-check"></i>
+          2026 · Año Internacional de las Cooperativas
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         REQUISITOS
+    ══════════════════════════════════════════════════ -->
+    <section id="requisitos" aria-labelledby="sec-heading">
+      <div class="container">
+        <div class="sectores-wrap">
+
+          <div class="reveal">
+            <div class="sectores-hdr">
+              <div class="label">Requisitos</div>
+              <h2 class="section-title" id="sec-heading">
+                Así de simple es <span class="accent">sumarte</span>
+              </h2>
+              <p>Buscamos personas listas para liderar su propio crecimiento dentro de la red. Te acompañamos en cada paso.</p>
+            </div>
+
+            <div class="sectores-grid" role="list">
+              <div class="sector-card reveal" role="listitem">
+                <i class="fa-solid fa-id-card sector-icon" aria-hidden="true"></i>
+                <h3>Mayor de 18 años</h3>
+              </div>
+              <div class="sector-card reveal d1" role="listitem">
+                <i class="fa-solid fa-brain sector-icon" aria-hidden="true"></i>
+                <h3>Deseos de aprender</h3>
+              </div>
+              <div class="sector-card reveal d2" role="listitem">
+                <i class="fa-solid fa-face-smile-beam sector-icon" aria-hidden="true"></i>
+                <h3>Actitud 100% positiva</h3>
+              </div>
+              <div class="sector-card reveal d3" role="listitem">
+                <i class="fa-solid fa-people-arrows sector-icon" aria-hidden="true"></i>
+                <h3>Ganas de construir tu red</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="lider-panel reveal d2">
+            <div class="lider-visual">
+              <img src="img/liderazgo.jpg" alt="Liderazgo de Impacto 3-6-9 acompañando el crecimiento de la red cooperativa">
+              <div class="lider-caption">
+                <span>Acompañamiento constante</span>
+                Te enseñamos todo lo que sabemos para que crezcas dentro de la red.
+              </div>
+            </div>
+            <p class="lider-note">
+              <strong>Liderazgo comprometido</strong> con cada persona que se une a Impacto 3-6-9: capacitación, seguimiento y acompañamiento real durante todo tu crecimiento dentro de la cooperativa.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         CONTACTO — con fondo parallax
+    ══════════════════════════════════════════════════ -->
+    <section id="contacto" class="section-media" aria-labelledby="contact-heading">
+      <div class="section-bg" data-parallax="0.15"
+           style="background-image:url('https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&amp;w=1800&amp;auto=format&amp;fit=crop');"
+           aria-hidden="true"></div>
+      <div class="section-tint" aria-hidden="true"></div>
+      <div class="section-shade" aria-hidden="true"></div>
+      <div class="particles-layer" aria-hidden="true"></div>
+
+      <div class="container">
+
+        <div class="contact-hdr reveal">
+          <div class="label">Contacto</div>
+          <h2 class="section-title" id="contact-heading">
+            Súmate a <span class="accent">la red</span>
+          </h2>
+          <p>Escríbenos por WhatsApp y resolvemos tus dudas sobre la cooperativa al instante.</p>
+        </div>
+
+        <div class="contact-box reveal">
+
+          <div class="contact-info">
+            <h3>Atención Directa</h3>
+            <p class="ci-sub">Cooperativa de Consumo · Red en México 🇲🇽</p>
+
+            <ul class="ci-list">
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Teléfono</h4>
+                  <p><a href="tel:+525564819302">+52 55 6481 9302</a></p>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>WhatsApp</h4>
+                  <p>Escríbenos y te explicamos cómo funciona la red.</p>
+                  <a href="https://wa.me/525564819302" target="_blank"
+                     rel="noopener noreferrer" class="ci-wa-link">
+                    Abrir chat →
+                  </a>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-brands fa-facebook"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Facebook</h4>
+                  <p>
+                    <a href="https://www.facebook.com/share/1G3b6LjB3K/" target="_blank" rel="noopener noreferrer">Página Oficial →</a><br>
+                    <a href="https://www.facebook.com/share/18ibnCAkDe/" target="_blank" rel="noopener noreferrer">Fanpage →</a>
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form-wrap">
+            <h3>Solicitar Información</h3>
+            <form id="wa-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="f-name">Nombre completo</label>
+                  <input type="text" id="f-name" class="form-control"
+                         placeholder="Ej. Nombre Apellido" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="f-interest">¿Qué necesitas?</label>
+                  <select id="f-interest" class="form-control">
+                    <option>Información general</option>
+                    <option>Quiero unirme a la red</option>
+                    <option>Dudas sobre los beneficios</option>
+                    <option>Dudas sobre la aportación</option>
+                    <option>Otro</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="f-msg">Cuéntanos más</label>
+                <textarea id="f-msg" class="form-control" rows="4"
+                          placeholder="Escribe tu duda o comentario…"></textarea>
+              </div>
+              <button type="submit" class="form-submit">
+                <i class="fa-brands fa-whatsapp"></i>
+                Hablar por WhatsApp
+              </button>
+              <p class="form-note">
+                Al enviar serás redirigido a WhatsApp para continuar la conversación.
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img src="img/logo-white.png" alt="Impacto 3-6-9">
+        </div>
+        <p class="footer-copy">
+          &copy; <span id="year"></span> Impacto 3-6-9 — Cooperativa Impacto 369 Potosí Mayab. Todos los derechos reservados.
+        </p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/share/1G3b6LjB3K/"
+             target="_blank" rel="noopener noreferrer"
+             class="footer-soc" aria-label="Facebook — Página Oficial">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://www.facebook.com/share/18ibnCAkDe/"
+             target="_blank" rel="noopener noreferrer"
+             class="footer-soc" aria-label="Facebook — Fanpage">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://wa.me/525564819302" target="_blank"
+             rel="noopener noreferrer" class="footer-soc" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════
+       FLOATING WHATSAPP
+  ══════════════════════════════════════════════════════ -->
+  <a href="https://wa.me/525564819302?text=Hola%2C%20visit%C3%A9%20su%20p%C3%A1gina%20de%20Impacto%203-6-9%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n."
+     target="_blank" rel="noopener noreferrer"
+     class="wa-btn" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
