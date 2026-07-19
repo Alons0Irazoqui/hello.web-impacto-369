@@ -330,7 +330,7 @@
         '. Vi la página de Impacto 3-6-9 y me interesa: ' + interest + '.';
       if(msg.trim()) text += ' Detalle: ' + msg.trim();
 
-      var url = 'https://wa.me/525564819302?text=' + encodeURIComponent(text);
+      var url = 'https://wa.me/524441146350?text=' + encodeURIComponent(text);
       window.open(url, '_blank', 'noopener');
     });
   }

@@ -20,8 +20,8 @@
 | **Nombre de marca** | IMPACTO 3-6-9 |
 | **Nombre completo (como aparece en redes)** | Cooperativa Impacto 369 Potosí Mayab |
 | **Tipo de negocio** | Cooperativa de consumo |
-| **Teléfono** | 55 6481 9302 &nbsp;→&nbsp; formato internacional: `+52 55 6481 9302` |
-| **WhatsApp (sugerido para CTA)** | `https://wa.me/525564819302` |
+| **Teléfono** | 444 114 6350 &nbsp;→&nbsp; formato internacional: `+52 444 114 6350` |
+| **WhatsApp (sugerido para CTA)** | `https://wa.me/524441146350` |
 | **Facebook (1)** | https://www.facebook.com/share/1G3b6LjB3K/ |
 | **Facebook (2)** | https://www.facebook.com/share/18ibnCAkDe/ |
 
@@ -131,7 +131,7 @@ Estos son requerimientos explícitos a implementar (el *cómo* técnico queda a 
 - [ ] **Efecto máquina de escribir en el título del Hero:** el título principal (o una frase dentro de él) debe escribirse letra por letra tipo "typewriter", como si se tecleara en vivo.
 - [ ] **Texto del Hero con letras que cambian de color:** además del efecto de máquina de escribir, las letras del título deben tener algún tratamiento de color animado (ej. degradado que se mueve, o cada letra cambiando de tono) usando la paleta de marca — en particular el cian neón como acento, consistente con cómo se usa ese color en el video de marca.
 - [ ] **Header/nav con comportamiento al scroll** (ej. cambia de transparente a sólido conforme se baja) — recomendado para reforzar la sensación premium, aunque no fue pedido explícitamente; queda a criterio de diseño.
-- [ ] **Botón de contacto directo a WhatsApp** usando el teléfono `55 6481 9302` (`https://wa.me/525564819302`), visible como CTA principal.
+- [ ] **Botón de contacto directo a WhatsApp** usando el teléfono `444 114 6350` (`https://wa.me/524441146350`), visible como CTA principal.
 
 ---
 
@@ -160,6 +160,6 @@ Estos son requerimientos explícitos a implementar (el *cómo* técnico queda a 
 
 ## 9. Contacto rápido
 
-- **Teléfono / WhatsApp:** +52 55 6481 9302 — https://wa.me/525564819302
+- **Teléfono / WhatsApp:** +52 444 114 6350 — https://wa.me/524441146350
 - **Facebook 1:** https://www.facebook.com/share/1G3b6LjB3K/
 - **Facebook 2:** https://www.facebook.com/share/18ibnCAkDe/
